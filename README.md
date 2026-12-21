@@ -33,6 +33,7 @@ Tools for creating or editing SVG markup, paths, and vector shapes.
 - [Affinity Designer](https://affinity.serif.com/) — Vector design app with SVG import and export. Commercial; free trial available.
 - [Boxy SVG](https://boxy-svg.com/) — Browser and desktop SVG editor for interface graphics and illustrations. Free version available.
 - [Figma](https://www.figma.com/) — Collaborative interface design tool with SVG import and export. Free tier available.
+- [Free Bubble Letters](https://freebubbleletters.org/) — Browser-based lettering tool that creates bubble-letter shapes from custom text and exports them as SVG for cutting machines. Free for Web.
 - [Inkscape](https://www.inkscape.org/) — Open-source vector graphics editor with native SVG support. Open source.
 - [Method-Draw](https://github.com/methodofaction/Method-Draw) — Open-source browser-based SVG editor derived from SVG-Edit. Open source.
 - [Photopea](https://www.photopea.com/) — Browser-based image editor with SVG import and export. Free for Web.
